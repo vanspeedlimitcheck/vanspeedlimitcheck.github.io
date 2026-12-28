@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://vanspeedlimitcheck.github.io/</loc><lastmod>2026-12-28</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://vanspeedlimitcheck.github.io/video/guide.jpg</video:thumbnail_loc>
+      <video:title>You know your van. But what is it, in law?</video:title>
+      <video:description>A short film about UK van speed limits. A van's legal type sets its limits, and two vans that look alike can have different ones. Seats, weight and windows can decide it.</video:description>
+      <video:content_loc>https://vanspeedlimitcheck.github.io/video/guide.mp4</video:content_loc>
+      <video:duration>87</video:duration>
+      <video:publication_date>2026-12-28</video:publication_date>
+    </video:video>
+  </url>
+  <url><loc>https://vanspeedlimitcheck.github.io/vans-with-side-windows.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vanspeedlimitcheck.github.io/campervan-speed-limits.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vanspeedlimitcheck.github.io/how-it-works.html</loc><lastmod>2026-12-28</lastmod></url>
+</urlset>

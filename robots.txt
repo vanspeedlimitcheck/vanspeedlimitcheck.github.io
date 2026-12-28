@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vanspeedlimitcheck.github.io/sitemap.xml
